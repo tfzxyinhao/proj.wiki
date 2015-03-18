@@ -1,10 +1,10 @@
 # Welcome to the wiki!
 
 ## Application
-  1.EnableCrossDomain
+  1.[EnableCrossDomain][1]
 
 ## Request
-  1. GetHeader
+  1. [GetHeader]
   2. GetCookie
   3. IsAjax
 
@@ -14,3 +14,7 @@
   3. Json
   4. Jsonp
   5. Redirect
+
+--
+[1]: 123
+  123
